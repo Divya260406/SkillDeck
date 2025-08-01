@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { useParams, useNavigate } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 import LoadingSpinner from '../components/LoadingSpinner';
@@ -27,23 +27,7 @@ const TestPage = () => {
     coding: 'Coding Test'
   };
 
-  useEffect(() => {
-    fetchQuestions();
-    // Start timer
-    const timer = setInterval(() => {
-      setTimeLeft(prev => {
-        if (prev <= 1) {
-          handleSubmit();
-          return 0;
-        }
-        return prev - 1;
-      });
-    }, 1000);
-
-    return () => clearInterval(timer);
-  }, []);
-
-  const fetchQuestions = async () => {
+  const fetchQuestions = useCallback(async () => {
     try {
       const [questionsResponse, companiesResponse] = await Promise.all([
         api.get(`/api/test/questions/${companyId}`),
@@ -59,7 +43,47 @@ const TestPage = () => {
     } finally {
       setLoading(false);
     }
-  };
+  }, [companyId]);
+
+  const handleSubmit = useCallback(async () => {
+    if (submitting) return;
+    
+    setSubmitting(true);
+    try {
+      const response = await api.post('/api/test/submit', {
+        companyId,
+        answers,
+        timeSpent: 3600 - timeLeft
+      });
+      
+      navigate('/results', { 
+        state: { 
+          results: response.data,
+          companyName: companyName
+        }
+      });
+    } catch (error) {
+      setError('Failed to submit test');
+      console.error('Submit error:', error);
+      setSubmitting(false);
+    }
+  }, [submitting, companyId, answers, timeLeft, navigate, companyName]);
+
+  useEffect(() => {
+    fetchQuestions();
+    // Start timer
+    const timer = setInterval(() => {
+      setTimeLeft(prev => {
+        if (prev <= 1) {
+          handleSubmit();
+          return 0;
+        }
+        return prev - 1;
+      });
+    }, 1000);
+
+    return () => clearInterval(timer);
+  }, [fetchQuestions, handleSubmit]);
 
   const handleAnswerSelect = (questionId, answerIndex) => {
     setAnswers(prev => ({
@@ -104,26 +128,6 @@ const TestPage = () => {
         setCurrentSection(prevSection);
         setCurrentQuestionIndex(questions[prevSection]?.length - 1 || 0);
       }
-    }
-  };
-
-  const handleSubmit = async () => {
-    setSubmitting(true);
-    try {
-      const response = await api.post('/api/test/submit', {
-        companyId,
-        answers
-      });
-      
-      navigate('/results', { 
-        state: { 
-          newResult: response.data.scores,
-          companyName 
-        }
-      });
-    } catch (error) {
-      setError(error.response?.data?.message || 'Failed to submit test');
-      setSubmitting(false);
     }
   };
 

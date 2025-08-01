@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useLocation } from 'react-router-dom';
 import { useAuth } from '../contexts/AuthContext';
 import LoadingSpinner from '../components/LoadingSpinner';
@@ -16,15 +16,7 @@ const TestResults = () => {
   const newResult = location.state?.newResult;
   const companyName = location.state?.companyName;
 
-  useEffect(() => {
-    fetchResults();
-    if (newResult) {
-      setShowNewResult(true);
-      setTimeout(() => setShowNewResult(false), 5000);
-    }
-  }, []);
-
-  const fetchResults = async () => {
+  const fetchResults = useCallback(async () => {
     try {
       const [resultsResponse, companiesResponse] = await Promise.all([
         api.get('/api/test/results'),
@@ -39,7 +31,15 @@ const TestResults = () => {
     } finally {
       setLoading(false);
     }
-  };
+  }, []);
+
+  useEffect(() => {
+    fetchResults();
+    if (newResult) {
+      setShowNewResult(true);
+      setTimeout(() => setShowNewResult(false), 5000);
+    }
+  }, [fetchResults, newResult]);
 
   const getCompanyName = (companyId) => {
     const company = companies.find(c => c._id === companyId);
