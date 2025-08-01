@@ -21,10 +21,13 @@ console.log('Connecting to MongoDB:', MONGODB_URI);
 mongoose.connect(MONGODB_URI, {
   useNewUrlParser: true,
   useUnifiedTopology: true,
+}).then(() => {
+  console.log('✅ Connected to MongoDB successfully');
 }).catch(error => {
   console.error('MongoDB connection error:', error);
   console.log('Make sure MongoDB is running locally on port 27017');
-  console.log('You can start MongoDB using: mongod');
+  console.log('You can start MongoDB using: mongod --dbpath /path/to/data');
+  // Continue running even if DB connection fails initially
 });
 
 // Models

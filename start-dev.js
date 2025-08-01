@@ -1,55 +1,65 @@
 const { spawn } = require('child_process');
 const path = require('path');
 
-console.log('🚀 Starting SkillDeck Development Servers...\n');
-
 // Set environment variables
 process.env.MONGODB_URI = process.env.MONGODB_URI || 'mongodb://localhost:27017/skilldeck';
-process.env.JWT_SECRET = process.env.JWT_SECRET || 'skilldeck-jwt-secret-key-development-only';
+process.env.JWT_SECRET = process.env.JWT_SECRET || 'skilldeck-jwt-secret-dev';
 
-// Start backend server
-console.log('📡 Starting Backend Server (Port 3000)...');
+console.log('🚀 Starting SkillDeck Full-Stack Application...\n');
+
+// Start backend
+console.log('📡 Starting Backend Server on port 3000...');
 const backend = spawn('node', ['server/index.js'], {
-  stdio: 'pipe',
-  env: { ...process.env }
+  stdio: ['ignore', 'pipe', 'pipe'],
+  env: { ...process.env },
+  cwd: __dirname
 });
 
 backend.stdout.on('data', (data) => {
-  console.log(`[BACKEND] ${data}`);
+  process.stdout.write(`[BACKEND] ${data}`);
 });
 
 backend.stderr.on('data', (data) => {
-  console.error(`[BACKEND ERROR] ${data}`);
+  process.stderr.write(`[BACKEND] ${data}`);
 });
 
-// Start frontend server after a delay
+// Wait for backend to start, then start frontend
 setTimeout(() => {
-  console.log('⚛️  Starting Frontend Server (Port 3001)...');
+  console.log('⚛️  Starting React Frontend...');
   const frontend = spawn('npm', ['start'], {
     cwd: path.join(__dirname, 'client'),
-    stdio: 'pipe',
-    env: { ...process.env, PORT: '3001' }
+    stdio: ['ignore', 'pipe', 'pipe'],
+    env: { 
+      ...process.env, 
+      PORT: '5173',
+      BROWSER: 'none',
+      REACT_APP_API_URL: 'http://localhost:3000'
+    }
   });
 
   frontend.stdout.on('data', (data) => {
-    console.log(`[FRONTEND] ${data}`);
+    process.stdout.write(`[FRONTEND] ${data}`);
   });
 
   frontend.stderr.on('data', (data) => {
-    console.error(`[FRONTEND ERROR] ${data}`);
+    process.stderr.write(`[FRONTEND] ${data}`);
   });
 
   frontend.on('close', (code) => {
-    console.log(`Frontend server exited with code ${code}`);
+    console.log(`🛑 Frontend exited with code ${code}`);
   });
+
+  // Handle process termination
+  process.on('SIGINT', () => {
+    console.log('\n🛑 Shutting down SkillDeck...');
+    frontend.kill('SIGINT');
+    backend.kill('SIGINT');
+    process.exit(0);
+  });
+
 }, 3000);
 
 backend.on('close', (code) => {
-  console.log(`Backend server exited with code ${code}`);
-});
-
-// Handle process termination
-process.on('SIGINT', () => {
-  console.log('\n🛑 Shutting down servers...');
-  process.exit();
+  console.log(`🛑 Backend exited with code ${code}`);
+  process.exit(code);
 });
