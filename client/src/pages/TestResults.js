@@ -1,11 +1,11 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { Link, useLocation } from 'react-router-dom';
-import { useAuth } from '../contexts/AuthContext';
+// import { useAuth } from '../contexts/AuthContext';
 import LoadingSpinner from '../components/LoadingSpinner';
 import api from '../utils/api';
 
 const TestResults = () => {
-  const { user } = useAuth();
+  // const { user } = useAuth();
   const location = useLocation();
   const [results, setResults] = useState([]);
   const [companies, setCompanies] = useState([]);
@@ -43,7 +43,7 @@ const TestResults = () => {
 
   const getCompanyName = (companyId) => {
     const company = companies.find(c => c._id === companyId);
-    return company?.name || 'Unknown Company';
+    return company?.companyName || 'Unknown Company';
   };
 
   const getOverallScore = (scores) => {
@@ -239,7 +239,7 @@ const TestResults = () => {
                           {result.scores.aptitude.percentage}%
                         </div>
                         <div className="text-xs text-gray-500 mt-1">
-                          Aptitude ({result.scores.aptitude.correct}/20)
+                          Aptitude ({result.scores.aptitude.correct}/10)
                         </div>
                         <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
                           <div 
@@ -254,7 +254,7 @@ const TestResults = () => {
                           {result.scores.technical.percentage}%
                         </div>
                         <div className="text-xs text-gray-500 mt-1">
-                          Technical ({result.scores.technical.correct}/20)
+                          Technical ({result.scores.technical.correct}/10)
                         </div>
                         <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
                           <div 
@@ -269,7 +269,7 @@ const TestResults = () => {
                           {result.scores.coding.percentage}%
                         </div>
                         <div className="text-xs text-gray-500 mt-1">
-                          Coding ({result.scores.coding.correct}/20)
+                          Coding ({result.scores.coding.correct}/10)
                         </div>
                         <div className="w-full bg-gray-200 rounded-full h-2 mt-2">
                           <div 
@@ -284,7 +284,7 @@ const TestResults = () => {
                   <div className="pt-4 border-t">
                     <div className="flex items-center justify-between text-sm">
                       <span className="text-gray-500">Total Questions:</span>
-                      <span className="font-medium">60 (20 each section)</span>
+                      <span className="font-medium">20 (10 each section)</span>
                     </div>
                     <div className="flex items-center justify-between text-sm mt-1">
                       <span className="text-gray-500">Correct Answers:</span>

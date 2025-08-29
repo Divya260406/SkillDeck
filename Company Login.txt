@@ -1,0 +1,5 @@
+ Company Logins
+- **TechCorp**: hr@techcorp.com / techcorp123
+- **InnovateSoft**: hr@innovatesoft.com / innovate123
+- **DataDriven**: hr@datadriven.com / datadriven123
+- **CodeMasters**: hr@codemasters.com / codemasters123

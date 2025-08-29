@@ -10,6 +10,7 @@ const UserDashboard = () => {
   const [testResults, setTestResults] = useState([]);
   const [loading, setLoading] = useState(true);
   const [error, setError] = useState('');
+// const [currentQuestionIndex, setCurrentQuestionIndex] = useState(0);
 
   useEffect(() => {
     fetchData();
@@ -43,10 +44,10 @@ const UserDashboard = () => {
       {/* Header */}
       <div className="mb-8">
         <h1 className="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">
-          Welcome back, {user?.username}!
+          Welcome, {user?.username}!
         </h1>
         <p className="text-lg text-gray-600">
-          Ready to take your next interview test? Choose from available companies below.
+          Ready to take your interview test? Choose from available companies below.
         </p>
       </div>
 
@@ -170,7 +171,7 @@ const UserDashboard = () => {
                       Coding
                     </div>
                   </div>
-                  <p className="text-xs text-gray-500 mt-2 text-center">20 questions each • 60 questions total</p>
+                  <p className="text-xs text-gray-500 mt-2 text-center">10 questions each • 30 questions total</p>
                 </div>
 
                 {completed ? (

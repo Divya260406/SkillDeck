@@ -1,0 +1,4290 @@
+[{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dd5"
+  },
+  "companyId": "company-a",
+  "type": "aptitude",
+  "question": "If a train travels 150 km in 3 hours, what is its average speed?",
+  "options": [
+    "50 km/h",
+    "60 km/h",
+    "70 km/h",
+    "80 km/h"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dd6"
+  },
+  "companyId": "company-a",
+  "type": "aptitude",
+  "question": "What is the next number in the series: 2, 4, 8, 16, ?",
+  "options": [
+    "20",
+    "24",
+    "32",
+    "30"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dd7"
+  },
+  "companyId": "company-a",
+  "type": "aptitude",
+  "question": "A man buys an item for ₹500 and sells it for ₹600. Find the profit percentage.",
+  "options": [
+    "10%",
+    "15%",
+    "20%",
+    "25%"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dd8"
+  },
+  "companyId": "company-a",
+  "type": "aptitude",
+  "question": "If the angles of a triangle are in the ratio 2:3:4, what is the smallest angle?",
+  "options": [
+    "20°",
+    "40°",
+    "60°",
+    "80°"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dd9"
+  },
+  "companyId": "company-a",
+  "type": "aptitude",
+  "question": "A shopkeeper gives 10% discount on an item worth ₹1,000. What is the final price?",
+  "options": [
+    "₹900",
+    "₹950",
+    "₹990",
+    "₹1,000"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.633Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dda"
+  },
+  "companyId": "company-a",
+  "type": "technical",
+  "question": "What does HTTP stand for?",
+  "options": [
+    "HyperText Transfer Protocol",
+    "High Transfer Text Protocol",
+    "Hyperlink Transfer Protocol",
+    "High Text Transfer Protocol"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260ddb"
+  },
+  "companyId": "company-a",
+  "type": "technical",
+  "question": "Which data type is immutable in Python?",
+  "options": [
+    "List",
+    "Set",
+    "Dictionary",
+    "Tuple"
+  ],
+  "correctAnswer": 3,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260ddc"
+  },
+  "companyId": "company-a",
+  "type": "technical",
+  "question": "Which layer of OSI model is responsible for routing?",
+  "options": [
+    "Transport",
+    "Network",
+    "Data Link",
+    "Application"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260ddd"
+  },
+  "companyId": "company-a",
+  "type": "technical",
+  "question": "What is the time complexity of inserting in a binary search tree (average case)?",
+  "options": [
+    "O(log n)",
+    "O(n)",
+    "O(1)",
+    "O(n log n)"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dde"
+  },
+  "companyId": "company-a",
+  "type": "technical",
+  "question": "Which SQL clause is used to sort results?",
+  "options": [
+    "ORDER BY",
+    "GROUP BY",
+    "WHERE",
+    "SELECT"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260ddf"
+  },
+  "companyId": "company-a",
+  "type": "coding",
+  "question": "Which of the following is a correct for loop in C?",
+  "options": [
+    "for(i = 0; i < n; i++)",
+    "for(i < n; i = 0)",
+    "loop i in range(n)",
+    "for each i in n"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de0"
+  },
+  "companyId": "company-a",
+  "type": "coding",
+  "question": "Which keyword is used to define a function in JavaScript?",
+  "options": [
+    "func",
+    "define",
+    "function",
+    "def"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de1"
+  },
+  "companyId": "company-a",
+  "type": "coding",
+  "question": "What is the output of: console.log(typeof null); in JavaScript?",
+  "options": [
+    "null",
+    "object",
+    "undefined",
+    "string"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de2"
+  },
+  "companyId": "company-a",
+  "type": "coding",
+  "question": "Which sorting algorithm is best for nearly sorted data?",
+  "options": [
+    "Bubble Sort",
+    "Insertion Sort",
+    "Merge Sort",
+    "Quick Sort"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.634Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de3"
+  },
+  "companyId": "company-a",
+  "type": "coding",
+  "question": "What does the following Python code print? print(2 ** 3)",
+  "options": [
+    "6",
+    "8",
+    "9",
+    "16"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de4"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 1: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de5"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 2: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de6"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 3: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de7"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 4: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de8"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 5: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260de9"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 6: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dea"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 7: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260deb"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 8: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dec"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 9: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260ded"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 10: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dee"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 11: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260def"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 12: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df0"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 13: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df1"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 14: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df2"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 15: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df3"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 16: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.635Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df4"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 17: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df5"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 18: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df6"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 19: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df7"
+  },
+  "companyId": "company-b",
+  "type": "aptitude",
+  "question": "Aptitude Question 20: If 5 workers can build a wall in 10 days, how many days will it take 10 workers?",
+  "options": [
+    "5 days",
+    "15 days",
+    "20 days",
+    "25 days"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df8"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 1: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260df9"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 2: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dfa"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 3: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dfb"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 4: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dfc"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 5: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dfd"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 6: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dfe"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 7: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260dff"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 8: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e00"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 9: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e01"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 10: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e02"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 11: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e03"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 12: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e04"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 13: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e05"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 14: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e06"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 15: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e07"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 16: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e08"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 17: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e09"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 18: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e0a"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 19: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.636Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e0b"
+  },
+  "companyId": "company-b",
+  "type": "technical",
+  "question": "Technical Question 20: Which protocol is used for secure web communication?",
+  "options": [
+    "HTTP",
+    "HTTPS",
+    "FTP",
+    "SMTP"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e0c"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 1: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e0d"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 2: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e0e"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 3: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e0f"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 4: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e10"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 5: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e11"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 6: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e12"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 7: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e13"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 8: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e14"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 9: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e15"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 10: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e16"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 11: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e17"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 12: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e18"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 13: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e19"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 14: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e1a"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 15: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e1b"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 16: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e1c"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 17: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e1d"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 18: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e1e"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 19: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e1f"
+  },
+  "companyId": "company-b",
+  "type": "coding",
+  "question": "Coding Question 20: Which data structure follows LIFO principle?",
+  "options": [
+    "Queue",
+    "Stack",
+    "Array",
+    "Linked List"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e20"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 1: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e21"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 2: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e22"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 3: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e23"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 4: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e24"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 5: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e25"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 6: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e26"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 7: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e27"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 8: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e28"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 9: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e29"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 10: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e2a"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 11: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.637Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e2b"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 12: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e2c"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 13: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e2d"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 14: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e2e"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 15: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e2f"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 16: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e30"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 17: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e31"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 18: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e32"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 19: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e33"
+  },
+  "companyId": "company-c",
+  "type": "aptitude",
+  "question": "Aptitude Question 20: What is 25% of 200?",
+  "options": [
+    "25",
+    "50",
+    "75",
+    "100"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e34"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 1: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e35"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 2: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e36"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 3: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e37"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 4: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e38"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 5: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e39"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 6: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e3a"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 7: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e3b"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 8: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e3c"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 9: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e3d"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 10: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e3e"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 11: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e3f"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 12: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e40"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 13: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e41"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 14: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e42"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 15: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e43"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 16: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e44"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 17: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e45"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 18: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e46"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 19: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e47"
+  },
+  "companyId": "company-c",
+  "type": "technical",
+  "question": "Technical Question 20: What is the purpose of CSS?",
+  "options": [
+    "Database management",
+    "Styling web pages",
+    "Server-side scripting",
+    "Network protocols"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.638Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e48"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 1: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e49"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 2: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e4a"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 3: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e4b"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 4: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e4c"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 5: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e4d"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 6: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e4e"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 7: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e4f"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 8: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e50"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 9: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e51"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 10: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e52"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 11: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e53"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 12: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e54"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 13: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e55"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 14: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e56"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 15: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e57"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 16: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e58"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 17: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e59"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 18: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e5a"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 19: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e5b"
+  },
+  "companyId": "company-c",
+  "type": "coding",
+  "question": "Coding Question 20: What does SQL stand for?",
+  "options": [
+    "Simple Query Language",
+    "Structured Query Language",
+    "Standard Query Language",
+    "Sequential Query Language"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e5c"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 1: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e5d"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 2: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e5e"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 3: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e5f"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 4: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e60"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 5: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e61"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 6: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e62"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 7: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e63"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 8: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e64"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 9: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e65"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 10: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e66"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 11: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e67"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 12: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e68"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 13: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e69"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 14: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e6a"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 15: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e6b"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 16: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e6c"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 17: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e6d"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 18: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e6e"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 19: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e6f"
+  },
+  "companyId": "company-d",
+  "type": "aptitude",
+  "question": "Aptitude Question 20: If x + 5 = 12, what is the value of x?",
+  "options": [
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "correctAnswer": 2,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.639Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e70"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 1: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e71"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 2: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e72"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 3: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e73"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 4: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e74"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 5: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e75"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 6: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e76"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 7: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e77"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 8: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e78"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 9: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e79"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 10: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e7a"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 11: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e7b"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 12: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e7c"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 13: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e7d"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 14: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e7e"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 15: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e7f"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 16: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e80"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 17: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e81"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 18: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e82"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 19: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e83"
+  },
+  "companyId": "company-d",
+  "type": "technical",
+  "question": "Technical Question 20: Which language is primarily used for Android app development?",
+  "options": [
+    "Swift",
+    "Java/Kotlin",
+    "Python",
+    "Ruby"
+  ],
+  "correctAnswer": 1,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e84"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 1: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e85"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 2: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e86"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 3: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e87"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 4: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e88"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 5: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e89"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 6: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e8a"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 7: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e8b"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 8: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e8c"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 9: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e8d"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 10: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e8e"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 11: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e8f"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 12: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e90"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 13: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e91"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 14: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e92"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 15: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.640Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e93"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 16: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e94"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 17: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e95"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 18: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e96"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 19: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  }
+},
+{
+  "_id": {
+    "$oid": "688dd3f829d6f423a8260e97"
+  },
+  "companyId": "company-d",
+  "type": "coding",
+  "question": "Coding Question 20: What is the correct way to declare a variable in JavaScript?",
+  "options": [
+    "var name;",
+    "variable name;",
+    "v name;",
+    "declare name;"
+  ],
+  "correctAnswer": 0,
+  "__v": 0,
+  "createdAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  },
+  "updatedAt": {
+    "$date": "2025-08-02T09:01:44.641Z"
+  }
+}]
