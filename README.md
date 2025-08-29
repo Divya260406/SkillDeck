@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # SkillDeck Interview Platform
 
 A comprehensive MERN stack interview platform where users take company-specific tests and companies view filtered candidate results.
