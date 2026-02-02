@@ -213,10 +213,3 @@ If you encounter any issues:
 2. Ensure all prerequisites are installed
 3. Verify MongoDB is running and accessible
 4. Check the console for error messages
-
-## License
-
-This project is for educational purposes.
-=======
-# SkillDeck
->>>>>>> 4ea9c95bbefa294722aa135e154ed0d016c7b30f
